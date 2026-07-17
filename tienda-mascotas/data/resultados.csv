@@ -1,0 +1,13 @@
+fecha_hora,tipo_mascota,producto_interes,frecuencia_compra,canal_preferido,producto_organico,presupuesto
+12/07/2026 00:00,Perro,Alimento premium,Semanal,Página web,Si,Más de $50.000
+12/07/2026 00:00,Gato,Ropa para mascotas,Quincenal,Página web,Si,$10.000 - $30.000
+12/07/2026 00:00,Gato,Ropa para mascotas,Quincenal,Aplicación móvil,No,$10.000 - $30.000
+12/07/2026 23:46,Perro,Juguetes interactivos,Quincenal,Redes sociales,No,$30.000 - $50.000
+12/07/2026 23:47,Gato,Alimento premium,Quincenal,Tienda física,No,Más de $50.000
+12/07/2026 23:48,Ave,Alimento premium,Semanal,Página web,Si,Más de $50.000
+12/07/2026 23:49,Gato,Alimento premium,Ocasional,Redes sociales,Tal vez,$10.000 - $30.000
+12/07/2026 23:50,Perro,Alimento premium,Mensual,Página web,Si,Más de $50.000
+12/07/2026 23:55,Perro,Servicio de peluquería,Mensual,Aplicación móvil,Si,$10.000 - $30.000
+12/07/2026 23:55,Otro,Alimento premium,Semanal,Página web,Tal vez,$10.000 - $30.000
+13/07/2026 01:08,Otro,Servicio de peluquería,Mensual,Aplicación móvil,No,Más de $50.000
+"2026-07-13 01:25:12",Gato,"Ropa para mascotas",Ocasional,"Página web",Si,"Más de $50.000"

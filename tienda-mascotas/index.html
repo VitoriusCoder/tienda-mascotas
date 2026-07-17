@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetLand | Encuesta de nuevos productos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Encabezado del sitio con el logo y el eslogan de la tienda -->
+  <header class="encabezado">
+    <div class="contenedor encabezado__contenido">
+      <div class="marca">
+        <span class="marca__icono" aria-hidden="true">🐾</span>
+        <span class="marca__nombre">PetLand</span>
+      </div>
+      <p class="encabezado__eslogan">Todo lo que tu mascota necesita, en un solo lugar</p>
+    </div>
+  </header>
+
+  <main class="contenedor principal">
+
+    <!-- Como introducción le explicamos de que tratara la encuesta al cliente -->
+    <section class="intro">
+      <h1>Ayúdanos a elegir nuestros próximos productos</h1>
+      <p>
+        En PetLand queremos seguir creciendo junto a ti y a tu mascota. Cuéntanos qué te
+        gustaría encontrar en nuestra tienda respondiendo esta breve encuesta de 6 preguntas.
+        Tus respuestas nos ayudarán a incorporar productos y servicios pensados para ustedes.
+      </p>
+    </section>
+
+    <!-- Aca adjuntamos la encuesta y cada respuesta es de una única selección -->
+    <form id="formularioEncuesta" class="tarjeta formulario" action="guardar.php" method="POST" novalidate>
+
+      <fieldset class="pregunta">
+        <legend>1. ¿Qué tipo de mascota tienes?</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="tipo_mascota" value="Perro" required> Perro</label>
+          <label class="opcion"><input type="radio" name="tipo_mascota" value="Gato"> Gato</label>
+          <label class="opcion"><input type="radio" name="tipo_mascota" value="Ave"> Ave</label>
+          <label class="opcion"><input type="radio" name="tipo_mascota" value="Otro"> Otro</label>
+        </div>
+        <span class="mensaje-error" data-error-para="tipo_mascota"></span>
+      </fieldset>
+
+      <fieldset class="pregunta">
+        <legend>2. ¿Qué producto te gustaría que incorporáramos?</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="producto_interes" value="Alimento premium" required> Alimento premium</label>
+          <label class="opcion"><input type="radio" name="producto_interes" value="Juguetes interactivos"> Juguetes interactivos</label>
+          <label class="opcion"><input type="radio" name="producto_interes" value="Ropa para mascotas"> Ropa para mascotas</label>
+          <label class="opcion"><input type="radio" name="producto_interes" value="Accesorios de higiene"> Accesorios de higiene</label>
+          <label class="opcion"><input type="radio" name="producto_interes" value="Servicio de peluquería"> Servicio de peluquería</label>
+        </div>
+        <span class="mensaje-error" data-error-para="producto_interes"></span>
+      </fieldset>
+
+      <fieldset class="pregunta">
+        <legend>3. ¿Con qué frecuencia compras productos para tu mascota?</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="frecuencia_compra" value="Semanal" required> Semanal</label>
+          <label class="opcion"><input type="radio" name="frecuencia_compra" value="Quincenal"> Quincenal</label>
+          <label class="opcion"><input type="radio" name="frecuencia_compra" value="Mensual"> Mensual</label>
+          <label class="opcion"><input type="radio" name="frecuencia_compra" value="Ocasional"> Ocasional</label>
+        </div>
+        <span class="mensaje-error" data-error-para="frecuencia_compra"></span>
+      </fieldset>
+
+      <fieldset class="pregunta">
+        <legend>4. ¿Qué canal prefieres para comprar?</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="canal_preferido" value="Tienda física" required> Tienda física</label>
+          <label class="opcion"><input type="radio" name="canal_preferido" value="Página web"> Página web</label>
+          <label class="opcion"><input type="radio" name="canal_preferido" value="Redes sociales"> Redes sociales</label>
+          <label class="opcion"><input type="radio" name="canal_preferido" value="Aplicación móvil"> Aplicación móvil</label>
+        </div>
+        <span class="mensaje-error" data-error-para="canal_preferido"></span>
+      </fieldset>
+
+      <fieldset class="pregunta">
+        <legend>5. ¿Pagarías más por productos naturales u orgánicos?</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="producto_organico" value="Si" required> Sí</label>
+          <label class="opcion"><input type="radio" name="producto_organico" value="No"> No</label>
+          <label class="opcion"><input type="radio" name="producto_organico" value="Tal vez"> Tal vez</label>
+        </div>
+        <span class="mensaje-error" data-error-para="producto_organico"></span>
+      </fieldset>
+
+      <fieldset class="pregunta">
+        <legend>6. ¿Cuál es tu presupuesto mensual aproximado en productos para mascotas?</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="presupuesto" value="Menos de $10.000" required> Menos de $10.000</label>
+          <label class="opcion"><input type="radio" name="presupuesto" value="$10.000 - $30.000"> $10.000 - $30.000</label>
+          <label class="opcion"><input type="radio" name="presupuesto" value="$30.000 - $50.000"> $30.000 - $50.000</label>
+          <label class="opcion"><input type="radio" name="presupuesto" value="Más de $50.000"> Más de $50.000</label>
+        </div>
+        <span class="mensaje-error" data-error-para="presupuesto"></span>
+      </fieldset>
+
+      <button type="submit" class="boton boton--principal">Enviar encuesta</button>
+    </form>
+
+    <p class="enlace-resultados">
+      ¿Ya respondiste? <a href="resultados.php">Ver resultados de la encuesta</a>
+    </p>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>&copy; 2026 PetLand · Encuesta interna de satisfacción y nuevos productos</p>
+    </div>
+  </footer>
+
+  <script src="js/validacion.js"></script>
+</body>
+</html>

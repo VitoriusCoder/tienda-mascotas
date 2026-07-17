@@ -1,0 +1,279 @@
+/* ==========================================================
+   Variables y sus paletas de colores utilizados para la tienda de mascotas
+   ========================================================== */
+:root {
+  --color-primario: #E97C40;   /* naranjo suave*/
+  --color-primario-oscuro: #C9622D;
+  --color-secundario: #4C7D5B; /* verde suave, evoca */
+  --color-texto: #3A2E27;
+  --color-fondo: #FFF8F0;      /* color crema */
+  --color-tarjeta: #FFFFFF;
+  --color-borde: #EAD9C8;
+  --color-error: #C0392B;
+  --radio-borde: 12px;
+  --sombra: 0 4px 14px rgba(58, 46, 39, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Verdana, Arial, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.encabezado {
+  background: linear-gradient(135deg, var(--color-primario), var(--color-primario-oscuro));
+  color: #fff;
+  padding: 28px 0;
+}
+
+.encabezado__contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.marca__icono {
+  font-size: 2.2rem;
+}
+
+.encabezado__eslogan {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+.principal {
+  padding: 36px 20px 60px;
+}
+
+.intro h1 {
+  font-size: 1.6rem;
+  color: var(--color-primario-oscuro);
+  margin-bottom: 10px;
+}
+
+.intro p {
+  margin-top: 0;
+  color: var(--color-texto);
+}
+
+.tarjeta {
+  background-color: var(--color-tarjeta);
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra);
+  padding: 28px;
+  margin-top: 20px;
+}
+
+.pregunta {
+  border: none;
+  border-bottom: 1px solid var(--color-borde);
+  padding: 0 0 20px 0;
+  margin: 0 0 20px 0;
+}
+
+.pregunta:last-of-type {
+  border-bottom: none;
+  margin-bottom: 10px;
+}
+
+.pregunta legend {
+  font-weight: 600;
+  padding: 0 0 12px 0;
+  color: var(--color-texto);
+}
+
+.opciones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 16px;
+}
+
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.opcion:hover {
+  border-color: var(--color-primario);
+}
+
+.opcion input[type="radio"] {
+  accent-color: var(--color-primario);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.mensaje-error {
+  display: block;
+  color: var(--color-error);
+  font-size: 0.85rem;
+  margin-top: 8px;
+  min-height: 1em;
+}
+
+.boton {
+  display: inline-block;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 26px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+.boton--principal {
+  background-color: var(--color-secundario);
+  color: #fff;
+  width: 100%;
+}
+
+.boton--principal:hover {
+  background-color: #3f6a4c;
+}
+
+.boton--principal:active {
+  transform: scale(0.99);
+}
+
+.enlace-resultados {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.enlace-resultados a {
+  color: var(--color-primario-oscuro);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enlace-resultados a:hover {
+  text-decoration: underline;
+}
+
+.pie {
+  background-color: var(--color-texto);
+  color: #fff;
+  padding: 16px 0;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.resumen {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.resumen__dato {
+  background-color: var(--color-tarjeta);
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra);
+  padding: 18px 22px;
+  flex: 1;
+  min-width: 180px;
+  text-align: center;
+}
+
+.resumen__dato .numero {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primario-oscuro);
+  display: block;
+}
+
+.grafico-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.grafico-tarjeta {
+  background-color: var(--color-tarjeta);
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra);
+  padding: 20px;
+}
+
+.grafico-tarjeta h2 {
+  font-size: 1rem;
+  margin-top: 0;
+  color: var(--color-primario-oscuro);
+}
+
+.aviso {
+  background-color: #FFF3E6;
+  border: 1px solid var(--color-primario);
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .opciones {
+    grid-template-columns: 1fr;
+  }
+
+  .grafico-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro h1 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .marca {
+    font-size: 1.5rem;
+  }
+
+  .encabezado__eslogan {
+    font-size: 0.85rem;
+  }
+
+  .tarjeta {
+    padding: 18px;
+  }
+
+  .boton--principal {
+    padding: 13px 18px;
+  }
+
+  .resumen {
+    flex-direction: column;
+  }
+}
